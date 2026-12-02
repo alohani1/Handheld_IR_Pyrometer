@@ -1,9 +1,9 @@
 #include <Arduino.h>
 #include <math.h>
+#include <Wire.h>
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h> 
 #include <Adafruit_ADS1X15.h> 
-
 
 const int INPUT1;
 const int INPUT2;
